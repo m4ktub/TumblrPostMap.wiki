@@ -6,6 +6,13 @@ Show introduction.
 
 Instructions.
 
+## Limitations
+
+* Not Configurable (only allows you to choose "tracks" or "no tracks").
+* Does not show movie posts.
+* Requires posts to be tagged with "geo".
+* Only supports the most generic version of the geo microformat.
+
 ## Live Demo
 
 A live demo can be seen in [[http://tumblrpostmap.tumblr.com/]]. Just click in the "See Map" to jump to the map. you can also click on the coordinates to go to a specific post in the map (by default the most recent is shown open). 
