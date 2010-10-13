@@ -1,7 +1,5 @@
 # Tumblr Post Map
 
-Show introduction.
-
 ## Using
 
 To include the map in your blog you can either create a custom page or customize your template to include the map together with the post list. Here I will only show how to create a custom page with the map and how posts are displayed there. Basically you just need to follow these steps:
