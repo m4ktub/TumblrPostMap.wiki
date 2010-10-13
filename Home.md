@@ -49,7 +49,11 @@ If you are posting by email you can include the HTML and it will be included in 
 Just another example of including coordinates:
 
 ```html
-<p class="geo">I love it here at the top of the Eiffel Tower (@<span class="latitude">48.8583</span>, <span class="longitude">2.2945</span>). It's lovely and, with this nice weather, I will get very nice pictures of Paris.</p>
+<p class="geo">I love it here at the top of the Eiffel 
+Tower (@<span class="latitude">48.8583</span>, 
+<span class="longitude">2.2945</span>). 
+It's lovely and, with this nice weather, I will get very 
+nice pictures of Paris.</p>
 ```
 
 ## Limitations
