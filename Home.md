@@ -4,7 +4,53 @@ Show introduction.
 
 ## Using
 
-Instructions.
+To include the map in your blog you can either create a custom page or customize your template to include the map together with the post list. Here I will only show how to create a custom page with the map and how posts are displayed there. Basically you just need to follow these steps:
+
+1. Create a custom page and paste the map Javascript code into it.
+2. Copy your main template HTML code into a new custom page.
+3. Change the custom page to include the map area, tracks area, and header includes.
+4. Write a post with geo position and tagged geo.
+5. Profit! :-)
+
+This will take around 20min (depending on the amount of tweaking you do in the custom page) and you can start by just using the map page as it is provided here. It's a very dull page but it will work. How to do each part is shown next.
+
+### Create custom page and paste the map Javascript code into it
+
+TODO
+
+### Copy you main template HTML code into a new custom page
+
+TODO
+
+### Change the custom page
+
+TODO
+
+### Write a post
+
+Currently, video posts are not shown but in any other post you need two do 2 things:
+
+1. Tag the post with "geo".
+2. Add the coordinates in a separate paragraph.
+
+Only posts tagged with "geo" are considered in the map. This allows to retrieve the posts more efficiently in the map and allows you to add regular (not geo tagged) posts through out the blog.
+
+To add the coordinates to your posts you will need to edit the post HTML (button in the toolbar) and add the following code:
+```html
+<p class="geo">Uluru, NT, Austrália: 
+    <span class="latitude">-25.345</span>, <span class="longitude">131.036111</span>
+</p>
+```
+
+Currently this is the only supported format. You obviously change the coordinates and the text as you like. Just note that in HTML the `<` and `>` are very important so just make sure you don't delete those while editing the coordinates. In a couple of times I've written `<span class="latitude">-25.345/span>`, or something similar, and the result is never what I want (the editor tries to correct things and make the code valid but it's not that smart).
+
+If you are posting by email you can include the HTML and it will be included in the post. To tag the post you place `#geo` in the end of the email body (or subject if it is an photo post).
+
+Just another example of including coordinates:
+
+```html
+<p class="geo">I love it here at the top of the Eiffel Tower (@<span class="latitude">48.8583</span>, <span class="longitude">2.2945</span>). It's lovely and, with this nice weather, I will get very nice pictures of Paris.</p>
+```
 
 ## Limitations
 
