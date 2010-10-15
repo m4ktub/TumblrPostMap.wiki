@@ -14,7 +14,11 @@ This will take around 20min (depending on the amount of tweaking you do in the c
 
 ### Create custom page and paste the map Javascript code into it
 
-TODO
+You can create extra pages in your Tumblr blog. You can used this for fixed pages with content like a post but if you don't show a link to the page you can also use it to store scripts or extra CSS. In this case, as the Javascript we used is a bit big, we place it in a separate page. So you have to add a new page and do 3 things:
+
+1. Choose a page URL like `/script/map`. If you change this then you just need to also change reference in the map page.
+2. Change the page type to "Custom Layout" so you can paste anything to it.
+3. Copy the content of [[map.js|http://github.com/m4ktub/TumblrPostMap/raw/master/map.js]] into the page's content box.
 
 ### Copy you main template HTML code into a new custom page
 
