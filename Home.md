@@ -19,7 +19,7 @@ You can create extra pages in your Tumblr blog. You can used this for fixed page
 2. Change the page type to "Custom Layout" so you can paste anything to it.
 3. Copy the content of [[map.js|http://github.com/m4ktub/TumblrPostMap/raw/master/map.js]] into the page's content box.
 
-### Copy you main template HTML code into a new custom page
+### Create a new standard page and paste an Javascript snippet into it
 
 Now we will create a map page with the same layout as the main post page. To do this we need to add a new standard page by customizing the blog, going to pages and create a page with
 
