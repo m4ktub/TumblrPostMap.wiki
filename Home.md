@@ -5,10 +5,9 @@
 To include the map in your blog you can either create a custom page or customize your template to include the map together with the post list. Here I will only show how to create a custom page with the map and how posts are displayed there. Basically you just need to follow these steps:
 
 1. Create a custom page and paste the map Javascript code into it.
-2. Copy your main template HTML code into a new custom page.
-3. Change the custom page to include the map area, tracks area, and header includes.
-4. Write a post with geo position and tagged geo.
-5. Profit! :-)
+2. Create a new standard page and paste an Javascript snippet into it.
+3. Write a post with geo position and tagged geo.
+4. Profit! :-)
 
 This will take around 20min (depending on the amount of tweaking you do in the custom page) and you can start by just using the map page as it is provided here. It's a very dull page but it will work. How to do each part is shown next.
 
