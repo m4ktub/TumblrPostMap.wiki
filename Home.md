@@ -16,17 +16,32 @@ This will take around 20min (depending on the amount of tweaking you do in the c
 
 You can create extra pages in your Tumblr blog. You can used this for fixed pages with content like a post but if you don't show a link to the page you can also use it to store scripts or extra CSS. In this case, as the Javascript we used is a bit big, we place it in a separate page. So you have to add a new page and do 3 things:
 
-1. Choose a page URL like `/script/map`. If you change this then you just need to also change reference in the map page.
+1. Choose the Page URL `/script/map.js`. This is required for the rest to work with your having to change the HTML code.
 2. Change the page type to "Custom Layout" so you can paste anything to it.
 3. Copy the content of [[map.js|http://github.com/m4ktub/TumblrPostMap/raw/master/map.js]] into the page's content box.
 
 ### Copy you main template HTML code into a new custom page
 
-TODO
+Now we will create a map page with the same layout as the main post page. To do this we need to add a new standard page by customizing the blog, going to pages and create a page with
 
-### Change the custom page
+1. Page URL of `/map` (or any other url)
+2. Page Layout of "Standard Layout"
+3. Page Title of "Map" (or your title for the page)
+4. "Show a link to this page" checked.
 
-TODO
+In the body you need to use the HTML button, in the editor. This will open a window to enter some HTML code. You just need to replace anything there with.
+
+```html
+<!-- still working on this, do not copy this -->
+```
+
+The previous code will add the map with all the geo tagged posts. If you also want the post tracks below the map, so that you can click the posts buttons and jump to a particular post, then you need to use the following code instead.
+
+```html
+<!-- still working on this, do not copy this -->
+```
+
+After you created the page and saved the customization you should see a button, in your blog, with the page title you choose. Clicking on it will take you to your map page. Now you just need to write some posts.
 
 ### Write a post
 
