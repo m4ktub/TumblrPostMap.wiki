@@ -1,5 +1,3 @@
-## Using
-
 To include the map in your blog you can either create a custom page or make a post with the same content. For a custom page you just need to follow these steps:
 
 1. Create the custom page `/scripts/map.js` and paste the [[map.js|http://github.com/m4ktub/TumblrPostMap/raw/master/map.js]] Javascript code into it.
