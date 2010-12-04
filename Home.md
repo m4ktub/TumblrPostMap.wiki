@@ -18,10 +18,23 @@ You can create extra pages in your Tumblr blog. You can used this for fixed page
 
 ### Create custom options.js page and paste Javascript code into it
 
-We need another custom page to contain another bit of Javascript. This is what starts the map generation and where you can configure options like the type of map displayed (terrain, hybrid, etc). Do the same steps as for the previous page but
+We need another custom page to contain another bit of Javascript. This is what starts the map generation and where you can configure options like the type of map displayed (terrain, hybrid, etc). Do the same steps as for the previous page butc hoose the Page URL `/scripts/options.js`. If you change the URL you will have to change the reference to it in the next steps.
 
-1. Choose the Page URL `/scripts/options.js`. If you change the URL you will have to change the reference to it in the next steps.
-2. Copy the content of [[options.js|http://github.com/m4ktub/TumblrPostMap/raw/master/options.js]] into the page's content box.
+Then copy the content of [[options.js|http://github.com/m4ktub/TumblrPostMap/raw/master/options.js]] (shown bellow) into the page's content box.
+
+```js
+$('span.tumblrpostmap').tumblrPostMap({
+  // options
+});
+```
+
+By default an hybrid google maps is shown in the post area and occupies the entire width and some height. You can specify some options to control part of that behavior: 
+
+**mapSize**  (`{ width: string, height: string }`)
+Controls the size of the generated map. By default the map occupies the width available and has an height in proportion to the width. You can specify a new width and height. The values are the css values so you need to include the unit like "px" (ex: `{ width: '100%', height: '200px'}`).
+
+**mapOptions** (`{ ... }`)
+Options passed to the Google Maps API. You can specify the options described in the [[api|http://code.google.com/intl/en/apis/maps/documentation/javascript/reference.html#MapOptions]]. The default options are `{ zoom: 8, mapTypeId: google.maps.MapTypeId.HYBRID }`.
 
 ### Create a custom page to include the map with the posts
 
