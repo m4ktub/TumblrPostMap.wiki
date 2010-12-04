@@ -1,55 +1,53 @@
-# Tumblr Post Map
-
 ## Using
 
-To include the map in your blog you can either create a custom page or customize your template to include the map together with the post list. Here I will only show how to create a custom page with the map and how posts are displayed there. Basically you just need to follow these steps:
+To include the map in your blog you can either create a custom page or make a post with the same content. For a custom page you just need to follow these steps:
 
-1. Create a custom page and paste the map Javascript code into it.
-2. Create a new standard page and paste an Javascript snippet into it.
-3. Write a post with geo position and tagged geo.
-4. Profit! :-)
+1. Create the custom page `/scripts/map.js` and paste the [[map.js|http://github.com/m4ktub/TumblrPostMap/raw/master/map.js]] Javascript code into it.
+2. Create the custom page `/scripts/options.js` and paste the [[options.js|http://github.com/m4ktub/TumblrPostMap/raw/master/options.js]] Javascript code into it.
+3. Create a new standard page and paste this [[HTML|http://github.com/m4ktub/TumblrPostMap/raw/master/page.html.txt]] snippet into it.
+4. Write a post with gps coordinates and tagged "geo".
+5. Profit! :-)
 
-This will take around 20min (depending on the amount of tweaking you do in the custom page) and you can start by just using the map page as it is provided here. It's a very dull page but it will work. How to do each part is shown next.
+This will take around 10 minutes. More detailed instructions follow.
 
-### Create custom page and paste the map Javascript code into it
+### Create custom map.js page and paste Javascript code into it
 
-You can create extra pages in your Tumblr blog. You can used this for fixed pages with content like a post but if you don't show a link to the page you can also use it to store scripts or extra CSS. In this case, as the Javascript we used is a bit big, we place it in a separate page. So you have to add a new page and do 3 things:
+You can create extra pages in your Tumblr blog. You can used this for fixed pages with content like a post but if you don't show a link to the page you can also use it to store scripts or extra CSS. In this case, as the Javascript we use is a bit big, we place it in a separate page. Also, there is no way to add javascript to you Tumblr blog without customizing the template. This way we avoid having to do that. So you have to add a new page and do 3 things:
 
-1. Choose the Page URL `/script/map.js`. This is required for the rest to work without you having to change the HTML code.
+1. Choose the Page URL `/scripts/map.js`. If you change the URL you will have to change the reference to it in the next steps.
 2. Change the page type to "Custom Layout" so you can paste anything to it.
 3. Copy the content of [[map.js|http://github.com/m4ktub/TumblrPostMap/raw/master/map.js]] into the page's content box.
 
-### Create a new standard page and paste an Javascript snippet into it
+### Create custom options.js page and paste Javascript code into it
 
-Now we will create a map page with the same layout as the main post page. To do this we need to add a new standard page by customizing the blog, going to pages and create a page with
+We need another custom page to contain another bit of Javascript. This is what starts the map generation and where you can configure options like the type of map displayed (terrain, hybrid, etc). Do the same steps as for the previous page but
 
-1. Page URL of `/map` (or any other url)
-2. Page Layout of "Standard Layout"
-3. Page Title of "Map" (or your title for the page)
-4. "Show a link to this page" checked.
+1. Choose the Page URL `/scripts/options.js`. If you change the URL you will have to change the reference to it in the next steps.
+2. Copy the content of [[options.js|http://github.com/m4ktub/TumblrPostMap/raw/master/options.js]] into the page's content box.
 
-In the body you need to use the HTML button, in the editor. This will open a window to enter some HTML code. You just need to replace anything there with.
+### Create a custom page to include the map with the posts
 
-```html
-<!-- still working on this, do not copy this -->
-```
-
-The previous code will add the map with all the geo tagged posts. If you also want the post tracks below the map, so that you can click the posts buttons and jump to a particular post, then you need to use the following code instead.
+Now that we have the code available in the blog we can create the map page. Create a new custom page, with the standard layout, for that. This page will use the blog's template so you just need to paste some HTML into it. You need to use the HTML button, in the editor. This will open a window to enter the HTML code directly. You just need to replace anything there with the following:
 
 ```html
-<!-- still working on this, do not copy this -->
+<p><span class="tumblrpostmap">
+<script type="text/javascript" src="http://maps.google.com/maps/api/js?sensor=false"></script>
+<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4/jquery.min.js"></script>
+<script type="text/javascript" src="/scripts/map.js"></script>
+<script type="text/javascript" src="/scripts/options.js"></script>
+</span></p>
 ```
 
-After you created the page and saved the customization you should see a button, in your blog, with the page title you choose. Clicking on it will take you to your map page. Now you just need to write some posts.
+Don't forget to check "Show Link on Page" to display a link to your page in the blog. Clicking on it will take you to your map page. Now you just need to write some posts.
 
 ### Write a post
 
-Currently, video posts are not shown but in any other post you need two do 2 things:
+Currently, video posts are not shown but in any other post you need to do 2 things:
 
 1. Tag the post with "geo".
 2. Add the coordinates in a separate paragraph.
 
-Only posts tagged with "geo" are considered in the map. This allows to retrieve the posts more efficiently in the map and allows you to add regular (not geo tagged) posts through out the blog.
+Only posts tagged with "geo" are considered in the map. This allows to retrieve the posts more efficiently and allows you to add regular (not geo tagged) posts through out the blog.
 
 To add the coordinates to your posts you will need to edit the post HTML (button in the toolbar) and add the following code:
 ```html
@@ -74,13 +72,13 @@ nice pictures of Paris.</p>
 
 ## Limitations
 
-* Not Configurable (only allows you to choose "tracks" or "no tracks").
+* Not very configurable
 * Does not show movie posts.
 * Requires posts to be tagged with "geo".
 * Only supports the most generic version of the geo microformat.
 
 ## Live Demo
 
-A live demo can be seen in [[http://tumblrpostmap.tumblr.com/]]. Just click in the "See Map" to jump to the map. you can also click on the coordinates to go to a specific post in the map (by default the most recent is shown open). 
+A live demo can be seen in [[http://tumblrpostmap.tumblr.com/]]. Just click in the "View Post Map" to jump to the map.
 
 Note that the blog contains more or less random locations and information from Wikipedia. There is no specific order or criteria for choosing those places other than what came to mind at the moment and me living in Lisbon, off course.
