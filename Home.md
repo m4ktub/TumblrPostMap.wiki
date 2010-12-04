@@ -88,6 +88,25 @@ nice pictures of Paris.</p>
 * Requires posts to be tagged with "geo".
 * Only supports the most generic version of the geo microformat.
 
+## Presentation problems
+
+Some Tumblr templates change the style of all images in the blog. This will affect the images used by google maps and it won't appear as expected. If that happens try to insert some Custom CSS in the blog in the advanced settings. Add the CSS shown bellow:
+
+```css
+#tumblrpostmap img {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	outline: 0;
+	vertical-align: baseline;
+	background: none;
+	max-width: none;
+	min-width: none;
+	-moz-box-shadow: none;
+	-moz-border-radius: 0px;
+}
+```
+
 ## Live Demo
 
 A live demo can be seen in [[http://tumblrpostmap.tumblr.com/]]. Just click in the "View Post Map" to jump to the map.
